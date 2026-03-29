@@ -9,6 +9,11 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^0.80.0",
+    "@neondatabase/serverless": "^1.0.2",
+    "@octokit/rest": "^22.0.1",
+    "@vercel/postgres": "^0.10.0",
+    "nanoid": "^5.1.7",
     "next": "16.2.1",
     "react": "19.2.4",
     "react-dom": "19.2.4"
